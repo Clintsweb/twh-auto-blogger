@@ -1,2 +1,1 @@
-# twh-auto-blogger
-WordPress plugin that auto-generates SEO blog posts using Claude AI, built for Teton Web Hosting.
+TWH Auto Blogger - A WordPress plugin built by Teton Data Systems LLC that auto-generates and publishes SEO-optimized blog posts using the Claude API. Features hybrid topic selection, Pexels image integration, AIOSEO meta support, and server-side cron scheduling.
